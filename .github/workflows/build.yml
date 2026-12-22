@@ -13,9 +13,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
-         uses: actions/checkout@v4
+           uses: actions/checkout@v4
       - name: Tao du an Android
-         run: |
+            run: |
               mkdir -p src/main/java/com/iptvpro
               cat > settings.gradle.kts <<'EOF'
               pluginManagement {
